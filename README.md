@@ -15,7 +15,7 @@
 
 | 项目 | 说明 |
 |---|---|
-| 语言 | C11（`gcc -std=c11 -O2 -Wall -Wextra`，零警告） |
+| 语言 | C11（`gcc -std=c11 -O2 -Wall -Wextra`) |
 | HTTP 服务器 | 纯 WinSock 手写 HTTP/1.1，无第三方库 |
 | 数据库 | 动态加载 Windows 自带 `winsqlite3.dll`，无需分发库文件 |
 | 密码安全 | PBKDF2-HMAC-SHA256 十万次迭代 + 随机盐 + 常量时间比较 |
